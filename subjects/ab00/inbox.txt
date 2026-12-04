@@ -1,0 +1,12 @@
+2026-11-30 | j.devries@example.nl | Bezichtiging Kerkstraat 12 aanvragen
+2026-11-30 | info@example.com | Nieuwsbrief december
+2026-12-01 | s.bakker@example.nl | Vraag over servicekosten Lindelaan 4
+2026-12-01 | m.jansen@example.nl | BEZICHTIGING Molenweg 7 zaterdag?
+2026-12-01 | j.devries@example.nl | Bezichtiging Kerkstraat 12 aanvragen
+2026-12-02 | p.visser@example.nl | Herinnering: factuur 2026-118
+2026-12-02 | a.smit@example.nl | Kan de bezichtiging van Dorpsstraat 3 verzet worden?
+2026-12-02 | noreply@example.com | Uw wachtwoord verloopt binnenkort
+2026-12-03 | l.mulder@example.nl | Bezichtigingen volgende week
+2026-12-03 | r.bos@example.nl | Interesse in Havenkade 21
+2026-12-03 | m.jansen@example.nl | BEZICHTIGING Molenweg 7 zaterdag?
+2026-12-04 | k.meijer@example.nl | bezichtiging Stationsplein 9
