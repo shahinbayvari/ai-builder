@@ -29,7 +29,4 @@ Most exercises use the same made-up Dutch estate agency, **Makelaardij Voorbeeld
 ```
 ab00/        my solutions, one folder per exercise
 subjects/    the subject PDF for each module (plus test data)
-ai-builder-automation-plan.md   the full plan and curriculum
 ```
-
-The full roadmap is in [ai-builder-automation-plan.md](ai-builder-automation-plan.md).
