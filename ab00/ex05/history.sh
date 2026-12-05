@@ -1,1 +1,2 @@
-git log -5 --pretty=format:%ad %s --date=short
+#!/bin/bash
+git log -5 --pretty=format:"%ad %s" --date=short
