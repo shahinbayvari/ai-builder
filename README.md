@@ -21,8 +21,28 @@ Most exercises use the same made-up Dutch estate agency, **Makelaardij Voorbeeld
 
 | Module | Topic | Status |
 |--------|-------|--------|
-| [ab00](ab00) | Terminal & Git | 🔨 in progress |
+| [ab00](#ab00--terminal--git) | Terminal & Git | ✅ passed |
 | ab01 | Personal site | ⏳ next |
+
+## ab00 · Terminal & Git
+
+📁 [Solutions](ab00) · 📄 [Subject](subjects/ab00/subject.pdf)
+
+**What:** small Bash scripts that build an office folder structure, count Markdown files, filter viewing requests out of an inbox, greet someone from an environment variable and print recent Git history. Plus the Git basics around them: `.gitignore`, `.gitattributes`, a real merge commit and a public repo.
+
+**Why:** everything after this lives in a terminal and on GitHub. Every API key in later modules reaches the code the same way `AB_NAME` does in `greet.sh`.
+
+**How:** only the tools each exercise allows (`mkdir`, `find`, `grep`, `sort`, `git log` and bash builtins). I worked inside WSL on the Linux file system, with LF line endings, and committed each exercise separately.
+
+**Run them** from the repo root:
+
+```bash
+(cd "$(mktemp -d)" && "$OLDPWD/ab00/ex01/office.sh" && ls -A office)  # builds office/ in a temp folder
+ab00/ex02/count_md.sh                          # number of .md files in the repo
+ab00/ex03/viewings.sh subjects/ab00/inbox.txt  # viewing requests, sorted, no duplicates
+AB_NAME=Ilse ab00/ex04/greet.sh                # Hello, Ilse!
+ab00/ex05/history.sh                           # last 5 commits
+```
 
 ## Repo layout
 
