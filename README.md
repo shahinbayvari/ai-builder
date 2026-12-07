@@ -4,6 +4,8 @@ My path from integration developer to AI automation builder, one exercise at a t
 
 I used to connect systems with Java and Apache Camel. Now I'm learning to use AI and LLMs to automate the everyday work of small businesses: emails, viewing requests, invoices and planning. This repo holds my exercises, from the first shell commands up to working AI automations.
 
+🌐 **My site:** [shahinbayvari.github.io](https://shahinbayvari.github.io), built in ab01.
+
 ## How it works
 
 The exercises were designed with Claude and follow the style of coding school 42:
