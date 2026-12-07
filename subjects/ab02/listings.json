@@ -1,0 +1,14 @@
+[
+  { "id": 1, "street": "Kerkstraat 12", "postcode": "3511 LK", "city": "Utrecht", "price": 425000, "m2": 85, "rooms": 3, "energyLabel": "B", "status": "for sale" },
+  { "id": 2, "street": "Lindenlaan 4", "postcode": "3818 GH", "city": "Amersfoort", "price": 365000, "m2": 102, "rooms": 4, "energyLabel": "C", "status": "for sale" },
+  { "id": 3, "street": "Slotlaan 88", "postcode": "3701 GP", "city": "Zeist", "price": 549000, "m2": 131, "rooms": 5, "energyLabel": "A", "status": "under offer" },
+  { "id": 4, "street": "Oudegracht 201", "postcode": "3511 NJ", "city": "Utrecht", "price": 615000, "m2": 96, "rooms": 3, "energyLabel": "D", "status": "for sale" },
+  { "id": 5, "street": "Vaartweg 17", "postcode": "1211 JE", "city": "Hilversum", "price": 289000, "m2": 58, "rooms": 2, "energyLabel": "C", "status": "for sale" },
+  { "id": 6, "street": "Langestraat 33", "postcode": "3811 AB", "city": "Amersfoort", "price": 312500, "m2": 74, "rooms": 3, "energyLabel": "B", "status": "sold" },
+  { "id": 7, "street": "Amsterdamsestraatweg 410", "postcode": "3551 CZ", "city": "Utrecht", "price": 349000, "m2": 67, "rooms": 2, "energyLabel": "E", "status": "for sale" },
+  { "id": 8, "street": "Kromme Nieuwegracht 9", "postcode": "3512 HC", "city": "Utrecht", "price": 785000, "m2": 142, "rooms": 5, "energyLabel": "C", "status": "under offer" },
+  { "id": 9, "street": "Bergweg 2", "postcode": "3707 AC", "city": "Zeist", "price": 398000, "m2": 90, "rooms": 4, "energyLabel": "A", "status": "for sale" },
+  { "id": 10, "street": "Kerkstraat 5", "postcode": "1211 CK", "city": "Hilversum", "price": 455000, "m2": 110, "rooms": 4, "energyLabel": "B", "status": "for sale" },
+  { "id": 11, "street": "Utrechtseweg 61", "postcode": "3818 EB", "city": "Amersfoort", "price": 275000, "m2": 55, "rooms": 2, "energyLabel": "D", "status": "for sale" },
+  { "id": 12, "street": "Wilhelminapark 7", "postcode": "3581 NA", "city": "Utrecht", "price": 1150000, "m2": 210, "rooms": 7, "energyLabel": "A", "status": "for sale" }
+]
