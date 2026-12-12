@@ -12,12 +12,12 @@ function roundCents(x) {
   return Math.round(x * 100 / 100);
 }
 
-export function commission(price, ratePct = 1.5, maximum = 2500) {
+export function commission(price, ratePct = 1.5, minimum = 2500) {
   if (typeof price !== "number" || !Number.isFinite(price) || price <= 0) {
     throw new RangeError("commission: price must be a positive number");
   }
   const fee = price * (ratePct / 100);
-  const excl = roundCents(Math.max(fee, maximum));
+  const excl = roundCents(Math.max(fee, minimum));
   const vat = roundCents(excl * VAT_RATE);
   return { excl, vat, incl: roundCents(excl + vat) };
 }
