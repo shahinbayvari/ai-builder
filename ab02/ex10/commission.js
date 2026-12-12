@@ -9,7 +9,7 @@
 const VAT_RATE = 0.21;
 
 function roundCents(x) {
-  return Math.round(x * 100 / 100);
+  return Math.round(x * 100) / 100;
 }
 
 export function commission(price, ratePct = 1.5, minimum = 2500) {
