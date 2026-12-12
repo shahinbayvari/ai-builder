@@ -30,4 +30,32 @@ describe("fn:commission", () => {
             { excl: 3000.15, vat: 630.03, incl: 3630.18 }
         )
     })
+
+    test("throws RangeError for a negative price", () => {
+        assert.throws(() => commission(-5), RangeError);
+    })
+
+    test("throws RangeError for a negative price", () => {
+        assert.throws(() => commission(0), RangeError);
+    })
+
+    test("throws RangeError for an Infinity price", () => {
+        assert.throws(() => commission(Infinity), RangeError);
+    })
+
+    test("throws RangeError for a NaN price", () => {
+        assert.throws(() => commission(NaN), RangeError);
+    })
+
+    test("throws RangeError for a negative price", () => {
+        assert.throws(() => commission("300000"), RangeError);
+    })
+
+    test("throws RangeError for a negative price", () => {
+        assert.throws(() => commission(undefined), RangeError);
+    })
+
+    test("does not throw RangeError for valid input", () => {
+        assert.doesNotThrow(() => commission(1))
+    })
 })
