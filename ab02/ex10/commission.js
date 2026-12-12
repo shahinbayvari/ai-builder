@@ -17,7 +17,7 @@ export function commission(price, ratePct = 1.5, minimum = 2500) {
     throw new RangeError("commission: price must be a positive number");
   }
   const fee = price * ratePct;
-  const excl = roundCents(Math.min(fee, minimum));
+  const excl = roundCents(Math.max(fee, minimum));
   const vat = roundCents(excl * VAT_RATE);
   return { excl, vat, incl: roundCents(excl + vat) };
 }
